@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CORE LOGIC | Software Engineering & Tech Partnerships</title>
+    <meta name="description" content="Engenharia de Software de alta performance. Parceiro técnico para agências e startups em São Carlos.">
+    
+    <style>
+        :root {
+            --bg: #000000;
+            --text: #ffffff;
+            --accent: #00ff66;
+            --gray: #0a0a0a;
+            --border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        body { background: var(--bg); color: var(--text); line-height: 1.6; }
+
+        .container { padding: 0 7%; max-width: 1300px; margin: 0 auto; }
+
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            background: rgba(0,0,0,0.9);
+            backdrop-filter: blur(15px);
+            border-bottom: var(--border);
+        }
+        .logo { font-weight: 900; font-size: 1.2rem; text-transform: uppercase; letter-spacing: 3px; }
+        .logo span { color: var(--accent); }
+
+        .hero { height: 90vh; display: flex; flex-direction: column; justify-content: center; }
+        .hero-badge { color: var(--accent); font-weight: 900; letter-spacing: 5px; font-size: 0.7rem; margin-bottom: 25px; }
+        h1 { font-size: clamp(2.5rem, 8vw, 6rem); font-weight: 900; line-height: 0.85; letter-spacing: -3px; }
+        .hero p { font-size: 1.2rem; max-width: 750px; margin-top: 40px; opacity: 0.8; }
+
+        /* SEÇÃO DE PARCERIAS (NOVIDADE) */
+        .partners-section { padding: 100px 0; border-top: var(--border); background: linear-gradient(to bottom, #000, #050505); }
+        .partners-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .partner-card { padding: 40px; background: #080808; border: 1px solid #111; border-radius: 4px; transition: 0.3s; }
+        .partner-card:hover { border-color: var(--accent); }
+        .partner-card h3 { color: var(--accent); margin-bottom: 15px; font-size: 1.1rem; }
+
+        .skills-section { padding: 100px 0; background: var(--gray); }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .skill-item { padding: 40px; border: var(--border); background: #050505; }
+        .skill-item h3 { color: var(--accent); margin-bottom: 15px; font-size: 1.1rem; text-transform: uppercase; }
+
+        .bio-section { padding: 100px 0; }
+        .bio-flex { display: flex; gap: 80px; flex-wrap: wrap; }
+        .bio-content { flex: 2; min-width: 300px; }
+        .status-box { flex: 1; border: 1px solid var(--accent); padding: 40px; position: relative; background: #050505; }
+        .status-tag { position: absolute; top: -12px; left: 20px; background: var(--accent); color: black; padding: 2px 10px; font-size: 0.7rem; font-weight: 900; }
+
+        .social-links { margin-top: 30px; display: flex; gap: 20px; }
+        .social-links a { color: var(--accent); text-decoration: none; font-size: 0.75rem; font-weight: 900; letter-spacing: 1px; }
+
+        .floating-wa {
+            position: fixed; bottom: 40px; right: 40px; background: #25d366; color: white;
+            padding: 20px 35px; border-radius: 50px; text-decoration: none; font-weight: 900; z-index: 1000;
+        }
+
+        footer { padding: 60px 5%; border-top: var(--border); text-align: center; font-size: 0.7rem; opacity: 0.5; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/5516999999999" class="floating-wa">CONTATO PARA PARCERIAS</a>
+
+    <header>
+        <div class="logo">CORE <span>LOGIC</span></div>
+        <div style="font-size: 0.6rem; opacity: 0.6; font-weight: 900;">UNIT 01 // SÃO CARLOS</div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-badge">// SOFTWARE ENGINEERING & TECH PARTNERS</div>
+            <h1>Arquitetura para <br> Escalar Negócios <br> <span style="color: var(--accent);">de Alto Nível.</span></h1>
+            <p>Desenvolvimento Full Stack focado em performance extrema e design de interação. A solução técnica para empresas, startups e agências que não aceitam lentidão.</p>
+        </section>
+
+        <section class="partners-section">
+            <span style="color: var(--accent); font-weight: 900; font-size: 0.7rem; letter-spacing: 3px;">COLABORAÇÃO</span>
+            <h2 style="font-size: 2.5rem; margin-top: 10px;">Parcerias de Sucesso</h2>
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <h3>Para Startups</h3>
+                    <p>Construção de MVPs escaláveis com **Banco de Dados Relacional** sólido, preparados para rodadas de investimento e crescimento acelerado.</p>
+                </div>
+                <div class="partner-card">
+                    <h3>Para Agências</h3>
+                    <p>Seja o seu braço de tecnologia. Entrego o **Front-end** de alta fidelidade e performance que o seu time de design projetou.</p>
+                </div>
+                <div class="partner-card">
+                    <h3>Consultoria Técnica</h3>
+                    <p>Análise de sistemas e diagnóstico de performance para empresas que precisam otimizar infraestruturas legadas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>Análise de Sistemas</h3>
+                    <p>Engenharia de requisitos para garantir que o software cumpra 100% dos objetivos de negócio.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Full Stack Dev</h3>
+                    <p>Domínio completo do ecossistema de desenvolvimento, do design de interação ao banco de dados.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Performance Lab</h3>
+                    <p>Otimização de sistemas para alcançar pontuações máximas em protocolos globais de velocidade.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bio-section">
+            <div class="bio-flex">
+                <div class="bio-content">
+                    <h2>Liderança em Engenharia</h2>
+                    <p style="margin-top: 20px;">A <strong>Core Logic</strong> é liderada por Emerson Conquista, profissional **Formado em TI** especializado em Análise e Desenvolvimento de Sistemas.</p>
+                    <p style="margin-top: 15px;">Com pós-graduação em andamento em desenvolvimento Full Stack, aplicamos **Lógica de Programação e Algoritmos** para criar soluções robustas na Capital da Tecnologia.</p>
+                    
+                    <div class="social-links">
+                        <a href="#">LINKEDIN</a>
+                        <a href="#">GITHUB</a>
+                        <a href="#">INSTAGRAM</a>
+                    </div>
+                </div>
+                
+                <div class="status-box">
+                    <div class="status-tag">HEAD OF ENGINEERING</div>
+                    <p style="font-weight: 900; color: var(--accent);">EMERSON CONQUISTA</p>
+                    <p style="font-size: 0.8rem; margin-top: 10px;">Graduado em Tecnologia pela Capital da Tecnologia</p>
+                    <p style="font-size: 0.8rem; opacity: 0.7;">Pós-Graduando Full Stack Specialist</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CORE LOGIC SYSTEMS // SÃO CARLOS - SP</p>
+        <p style="margin-top: 10px; opacity: 0.3;">Fundamentos de Design de Sistemas e Banco de Dados Relacional aplicados</p>
+    </footer>
+
+</body>
+</html>
